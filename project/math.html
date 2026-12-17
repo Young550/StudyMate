@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учебные материалы по математике — StudyMate.">
+
+    <title>Математика — StudyMate</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='sans-serif' font-size='44' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="subject" data-subject="math">
+
+<a class="skip-link" href="#main">К содержимому</a>
+
+<header>
+    <div class="header-inner">
+        <a class="logo" href="index.html#hero">
+            StudyMate<span class="logo-dot">.</span>
+        </a>
+
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li>
+                    <a href="index.html#hero">Главная</a>
+                </li>
+                <li>
+                    <a href="index.html#subjects" aria-current="page">
+                        Каталог предметов
+                    </a>
+                </li>
+                <li>
+                    <a href="saved.html">
+                        Сохранённые <span id="savedCount" class="count">0</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="index.html#about">О нас</a>
+                </li>
+            </ul>
+        </nav>
+
+        <button type="button" id="openAuthBtn" class="profile-btn">
+            Войти / Профиль
+        </button>
+    </div>
+</header>
+
+<main id="main">
+
+    <section class="subject-header">
+        <a href="index.html#subjects" class="back-link">
+            ← К каталогу предметов
+        </a>
+
+        <span class="subject-icon" aria-hidden="true">∑</span>
+
+        <h1>Математика</h1>
+
+        <p>
+            Алгебра, геометрия, математический анализ
+            и теория вероятностей.
+        </p>
+    </section>
+
+    <section class="notes-section">
+        <div class="section-heading">
+            <h2>Материалы по предмету</h2>
+
+            <span id="resultCount" class="muted" role="status"></span>
+        </div>
+
+        <div class="notes-list" id="notesList"></div>
+
+        <div id="emptyState" class="empty-state" hidden>
+            <h3>Материалы скоро появятся</h3>
+        </div>
+    </section>
+
+    <noscript>
+        <p class="notice">
+            Включите JavaScript, чтобы просматривать материалы,
+            пользоваться авторизацией и закладками.
+        </p>
+    </noscript>
+
+</main>
+
+<dialog id="authModal" aria-labelledby="authTitle">
+    <div class="modal-content">
+
+        <button type="button"
+                class="close-btn"
+                id="closeAuthBtn"
+                aria-label="Закрыть окно">
+            ×
+        </button>
+
+        <h2 id="authTitle">Авторизация</h2>
+
+        <form id="authForm">
+
+            <div class="form-group">
+                <label for="authEmail">Email</label>
+
+                <input type="email"
+                       id="authEmail"
+                       autocomplete="username"
+                       maxlength="254"
+                       placeholder="example@mail.com"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="authPassword">Пароль</label>
+
+                <input type="password"
+                       id="authPassword"
+                       autocomplete="current-password"
+                       minlength="8"
+                       maxlength="128"
+                       placeholder="••••••••"
+                       required>
+            </div>
+
+            <button type="submit" class="primary-btn auth-submit-btn">
+                Войти
+            </button>
+
+        </form>
+    </div>
+</dialog>
+
+<footer>
+    <div class="footer-inner">
+        <p>
+            © 2026 StudyMate. Разработано Шалкар Ерұлан и Тоқтасын Азамат
+            <br>
+            <span>Группа MCM 2503 · Учебный проект</span>
+        </p>
+
+        <a href="index.html#about">О проекте</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

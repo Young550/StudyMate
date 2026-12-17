@@ -1,0 +1,13 @@
+[
+  {"id": "math-notes", "subject": "math", "format": "PDF", "title": "Конспект по высшей математике (1 семестр)", "author": "Ерұлан Ш.", "description": "Полный конспект лекций по матрицам и пределам.", "tags": ["матрицы", "пределы", "лекции"]},
+  {"id": "history-exam", "subject": "history", "format": "DOCX", "title": "Шпаргалка к экзамену по истории", "author": "Азамат Т.", "description": "Краткие ответы на 50 экзаменационных вопросов.", "tags": ["экзамен", "история"]},
+  {"id": "physics-labs", "subject": "physics", "format": "ZIP", "title": "Лабораторные работы по физике", "author": "Студент", "description": "Архив лабораторных работ с графиками и расчётами.", "tags": ["лабораторные", "графики"]},
+  {"id": "python-basics", "subject": "programming", "format": "PDF", "title": "Основы Python: шпаргалка для новичков", "author": "Айгуль М.", "description": "Основные структуры данных, циклы и функции.", "tags": ["python", "циклы", "функции"]},
+  {"id": "academic-writing", "subject": "languages", "format": "PDF", "title": "Английский язык: Academic Writing", "author": "Language Center", "description": "Правила написания академических эссе и писем.", "tags": ["английский", "эссе", "academic writing"]},
+  {"id": "math-formulas", "subject": "math", "format": "DOCX", "title": "Формулы и интегралы (Шпаргалка)", "author": "Азамат Т.", "description": "Основные формулы интегрирования и производных.", "tags": ["интегралы", "производные", "формулы"]},
+  {"id": "thermodynamics", "subject": "physics", "format": "PDF", "title": "Лекции по термодинамике", "author": "Кафедра физики", "description": "Разбор циклов Карно и законов термодинамики.", "tags": ["карно", "термодинамика"]},
+  {"id": "python-algorithms", "subject": "programming", "format": "ZIP", "title": "Основы Python и алгоритмы", "author": "Ерұлан Ш.", "description": "Скрипты и разбор типовых олимпиадных задач.", "tags": ["python", "алгоритмы", "олимпиады"]},
+  {"id": "html-css", "subject": "programming", "format": "PDF", "title": "Шпаргалка по HTML5 и CSS3 Flexbox/Grid", "author": "Веб-разработчики", "description": "Краткий справочник по современной вёрстке.", "tags": ["html", "css", "flexbox", "grid"]},
+  {"id": "kazakh-language", "subject": "languages", "format": "PDF", "title": "Қазақ тілі: грамматика и практика", "author": "Команда StudyMate", "description": "Подборка правил, примеров и упражнений по казахскому языку.", "tags": ["казахский", "қазақ тілі", "грамматика"]},
+  {"id": "russian-language", "subject": "languages", "format": "DOCX", "title": "Русский язык: научный стиль речи", "author": "Команда StudyMate", "description": "Структура научного текста, аннотация и работа с терминами.", "tags": ["русский", "научный стиль", "аннотация"]}
+]

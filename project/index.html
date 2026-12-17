@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StudyMate — учебные материалы, поиск по предметам и персональные закладки для студентов.">
+
+    <title>Конспекты и учебные материалы — StudyMate</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='sans-serif' font-size='44' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="home">
+
+<a class="skip-link" href="#main">К содержимому</a>
+
+<header>
+    <div class="header-inner">
+        <a class="logo" href="index.html#hero">
+            StudyMate<span class="logo-dot">.</span>
+        </a>
+
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li>
+                    <a href="index.html#hero" aria-current="page">
+                        Главная
+                    </a>
+                </li>
+                <li>
+                    <a href="index.html#subjects">
+                        Каталог предметов
+                    </a>
+                </li>
+                <li>
+                    <a href="saved.html">
+                        Сохранённые <span id="savedCount" class="count">0</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="index.html#about">О нас</a>
+                </li>
+            </ul>
+        </nav>
+
+        <button type="button" id="openAuthBtn" class="profile-btn">
+            Войти / Профиль
+        </button>
+    </div>
+</header>
+
+<main id="main">
+
+    <section id="hero">
+        <span class="eyebrow">УЧИТЬСЯ ПРОЩЕ ВМЕСТЕ</span>
+
+        <h1>Учебные материалы и<br>конспекты для студентов</h1>
+
+        <p>
+            Лекции, шпаргалки и подготовка к экзаменам — в одном месте.
+        </p>
+
+        <div id="reactSearch"></div>
+
+        <div class="hero-caption">
+            Находи полезное. Сохраняй нужное. Готовься к занятиям.
+        </div>
+    </section>
+
+    <section id="subjects">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">ВЫБЕРИ НАПРАВЛЕНИЕ</span>
+                <h2>Каталог предметов</h2>
+            </div>
+
+            <span class="muted">4 направления</span>
+        </div>
+
+        <div class="subjects-list">
+
+            <a href="math.html" class="subject-card-link">
+                <article>
+                    <span class="subject-icon" aria-hidden="true">∑</span>
+
+                    <h3>Математика</h3>
+
+                    <p>
+                        Алгебра, геометрия, математический анализ
+                        и теория вероятностей.
+                    </p>
+
+                    <span class="subject-link-text">
+                        Перейти <span aria-hidden="true">→</span>
+                    </span>
+                </article>
+            </a>
+
+            <a href="physics.html" class="subject-card-link">
+                <article>
+                    <span class="subject-icon" aria-hidden="true">λ</span>
+
+                    <h3>Физика</h3>
+
+                    <p>
+                        Механика, оптика, термодинамика
+                        и электродинамика.
+                    </p>
+
+                    <span class="subject-link-text">
+                        Перейти <span aria-hidden="true">→</span>
+                    </span>
+                </article>
+            </a>
+
+            <a href="languages.html" class="subject-card-link">
+                <article>
+                    <span class="subject-icon" aria-hidden="true">Аа</span>
+
+                    <h3>Языки</h3>
+
+                    <p>
+                        Английский, казахский, русский
+                        и академическое письмо.
+                    </p>
+
+                    <span class="subject-link-text">
+                        Перейти <span aria-hidden="true">→</span>
+                    </span>
+                </article>
+            </a>
+
+            <a href="programming.html" class="subject-card-link">
+                <article>
+                    <span class="subject-icon" aria-hidden="true">{ }</span>
+
+                    <h3>Программирование</h3>
+
+                    <p>
+                        Python, HTML/CSS, алгоритмы
+                        и структуры данных.
+                    </p>
+
+                    <span class="subject-link-text">
+                        Перейти <span aria-hidden="true">→</span>
+                    </span>
+                </article>
+            </a>
+
+        </div>
+    </section>
+
+    <section id="recent-notes">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">ДЛЯ СЛЕДУЮЩЕГО ЗАНЯТИЯ</span>
+                <h2>Рекомендуемые материалы</h2>
+            </div>
+        </div>
+
+        <div class="carousel-viewport"
+             id="carouselViewport"
+             role="region"
+             aria-label="Рекомендуемые материалы">
+
+            <div class="carousel-track" id="carouselTrack"></div>
+        </div>
+    </section>
+
+    <section id="about">
+        <span class="eyebrow">СТУДЕНТЫ — СТУДЕНТАМ</span>
+
+        <h2>О проекте StudyMate</h2>
+
+        <p>
+            StudyMate — образовательная платформа для поиска
+            и организации учебных материалов.
+            Проект помогает студентам находить лекции, конспекты
+            и материалы для подготовки к занятиям.
+        </p>
+
+        <p>
+            Пользователям доступны каталог предметов, поиск,
+            регистрация и персональные закладки.
+            Сохранённые материалы привязаны к личному аккаунту.
+        </p>
+    </section>
+
+    <noscript>
+        <p class="notice">
+            Включите JavaScript, чтобы пользоваться поиском,
+            авторизацией и закладками.
+        </p>
+    </noscript>
+
+</main>
+
+<dialog id="authModal" aria-labelledby="authTitle">
+    <div class="modal-content">
+
+        <button type="button"
+                class="close-btn"
+                id="closeAuthBtn"
+                aria-label="Закрыть окно">
+            ×
+        </button>
+
+        <h2 id="authTitle">Авторизация</h2>
+
+        <form id="authForm">
+
+            <div class="form-group">
+                <label for="authEmail">Email</label>
+
+                <input type="email"
+                       id="authEmail"
+                       autocomplete="username"
+                       maxlength="254"
+                       placeholder="example@mail.com"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="authPassword">Пароль</label>
+
+                <input type="password"
+                       id="authPassword"
+                       autocomplete="current-password"
+                       minlength="8"
+                       maxlength="128"
+                       placeholder="••••••••"
+                       required>
+            </div>
+
+            <button type="submit" class="primary-btn auth-submit-btn">
+                Войти
+            </button>
+
+        </form>
+    </div>
+</dialog>
+
+<footer>
+    <div class="footer-inner">
+        <p>
+            © 2026 StudyMate. Разработано Шалкар Ерұлан и Тоқтасын Азамат
+            <br>
+            <span>Группа MCM 2503 · Учебный проект</span>
+        </p>
+
+        <a href="index.html#about">О проекте</a>
+    </div>
+</footer>
+
+<script src="lib/react.js"></script>
+<script src="lib/react-dom.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
